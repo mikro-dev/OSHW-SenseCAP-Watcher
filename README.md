@@ -23,6 +23,12 @@
 
 </div>
 
+## Push-to-talk firmware specification · v.0.1-Alpha
+
+This fork contains a [single Watcher firmware and Cloudflare specification](./Documentation/Firmware_architecture_Overview/watcher_push_to_talk_spec.md), including the complete D1 SQL schema and local validation results. The proposed firmware uses bottom USB-C Web Serial registration and browser Wi-Fi setup, with no mobile app. Home contains only **Talk** and **Settings**; Settings contains only **Shutdown**. Rotate the dial to navigate, click to select, double-click to go back, and hold/release inside Talk to record/send.
+
+This branch adds the specification; the PTT firmware has not been implemented, built or flashed. The upstream material below describes the original factory firmware. The specification identifies the separate buildable firmware repository and the source changes required for this profile.
+
 ## :grinning: Introduction
 
 SenseCAP Watcher is built on ESP32S3, incorporating a Himax WiseEye2 HX6538 AI chip with Arm Cortex-M55 & Ethos-U55, excelling in image and vector data processing. Equipped with a camera, microphone, speaker, SenseCAP Watcher can see, hear, talk. Plus, with LLM-enabled SenseCraft suite, SenseCAP Watcher understands your commands, perceives its surroundings, and triggers actions accordingly.
