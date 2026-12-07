@@ -25,7 +25,7 @@
 
 ## Push-to-talk firmware specification · v.0.1-Alpha
 
-This fork contains a [single Watcher firmware and Cloudflare specification](./Documentation/Firmware_architecture_Overview/watcher_push_to_talk_spec.md), including the complete D1 SQL schema and local validation results. The proposed firmware uses bottom USB-C Web Serial registration and browser Wi-Fi setup, with no mobile app. Home contains only **Talk** and **Settings**; Settings contains only **Shutdown**. Rotate the dial to navigate, click to select, double-click to go back, and hold/release inside Talk to record/send.
+This fork contains a [standalone Watcher firmware update specification](./Documentation/Firmware_architecture_Overview/watcher_push_to_talk_spec.md). It covers the firmware, browser USB setup and required API contracts; the Cloudflare backend and database specifications are maintained separately. The proposed firmware uses bottom USB-C Web Serial registration and browser Wi-Fi setup, with no mobile app. Home contains only **Talk** and **Settings**; Settings contains only **Shutdown**. Rotate the dial to navigate, click to select, double-click to go back, and hold/release inside Talk to record/send.
 
 This branch adds the specification; the PTT firmware has not been implemented, built or flashed. The upstream material below describes the original factory firmware. The specification identifies the separate buildable firmware repository and the source changes required for this profile.
 
